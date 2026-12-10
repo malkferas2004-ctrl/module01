@@ -1,0 +1,5 @@
+| Benefit | Organisation | Main conditions | Portal section |
+|---------|--------------|-----------------|----------------|
+| Work Mobility Pass | Galactic Housing Fund | Employee of a private company with at least 10 employees, moving for work (relocation, new job, headquarters transfer). New home more than 70 km away, or on another planet. Apply **before** paying any moving costs. Grant of up to €1,500. | §1 (`id="s1"`) |
+| Moving costs deduction | Galactic Tax Administration | Employee moving because the place of work changes. Choose to deduct **actual expenses** instead of the standard 10% allowance, and keep the receipts. Only worth it if actual expenses exceed the 10% allowance. | §5 (`id="s5"`) |
+| Employer contribution | Your employer | Employee affected by a relocation or headquarters transfer. Conditions depend on the company or collective agreement, so ask HR. | §6 (`id="s6"`) |

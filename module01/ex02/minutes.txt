@@ -1,0 +1,38 @@
+MINUTES: Marketing launch of the AUBE range
+
+- **Date:** Thursday, December 10, 2026 (the recording file is named "meeting_today_14h02", so I took the date from today)
+- **Participants:**
+  - You (project manager, chaired the meeting; Speaker 1)
+  - Marek Nowak (Speaker 2)
+  - Leo (Speaker 3)
+  - Sofia Reyes (Speaker 4)
+
+**DECISIONS**
+- **Retail price:** 79 euros for the bedside lamp. The meeting first agreed 89 euros, then lowered it because Bazar Betelgeuse expects entry-level positioning. Marek checked the margins with Thomas and says it is still profitable.
+- **Photo shoot:** in 14 days (December 24), not 11 days, because the photographer is not available earlier. This still meets Leo's need for the photos within 3 weeks at the latest.
+- **Ad budget:** 12,000 euros, not 15,000, so that it passes finance. It is subject to finance approval. The breakdown will be redone.
+- **Influencers:** no decision (see open issues).
+
+**ACTIONS**
+
+| What | Who | By when |
+|------|-----|---------|
+| Correct the retail price to 79 euros | You | Not stated |
+| Confirm the shoot date (in 14 days) with the photographer | You | Not stated |
+| Write and send the brief for the photo shoot | Sofia | Within 1 week (December 17) |
+| Redo the ad budget breakdown at 12,000 euros and send it to Marek | Leo | In 4 days (December 14) |
+| Get the 12,000 euros approved by the finance department | Marek | Meeting with finance in 8 days (December 18) |
+| Send the influencer list with a cost estimate | Leo | In 8 days (December 18) |
+| Send these minutes | You | Tonight |
+
+**OPEN ISSUES**
+- **Influencers:** it is undecided whether they are paid or simply sent lamps. The decision will be made once the budget is approved, based on Leo's list and cost estimate.
+- **Budget approval:** finance has not yet approved the 12,000 euros.
+- **Photographer:** the 14-day date is not yet confirmed.
+- **Studio booking:** Sofia booked the studio for day 11, but the shoot is now on day 14. Nobody was assigned to move the booking.
+- **Price of the other lamps:** only the bedside lamp was discussed.
+
+**Points to check before sending:**
+- The transcript has no names for the speakers. I identified Marek, Leo and Sofia from how you addressed them. Please check that Speaker 2 is Marek and Speaker 3 is Leo, and add Leo's job title if you want one.
+- The recognition quality is "average". The transcript says "ob range", "beetle juice bazaar" and "sub ether network". I read these as the AUBE range and Bazar Betelgeuse, and left the network name as heard.
+- Thomas's 9-day delivery of the matt brass prototypes was mentioned but not assigned as an action, so I left it out of the table. The 14-day shoot date works with it.
